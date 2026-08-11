@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title data-i18n="title_index">Vehicle Maintenance Tracker</title>
+    <link rel="stylesheet" href="Data/CSS/Master.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" onerror="this.remove()">
+    <link rel="shortcut icon" href="Data/IMG/favicon.png" type="image/x-icon">
+</head>
+<body class="landing-page">
+
+    <!-- ============ LANDING PAGE ============ -->
+    <div id="page-landing" class="active">
+    <!-- Navigation -->
+    <nav class="site-nav">
+        <div class="site-nav-inner">
+            <a class="brand" href="#">
+                <img class="brand-logo" src="Data/IMG/favicon.png" alt="Maintenance Logger logo">
+                <span data-i18n="brand">Maintenance Logger</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features" data-i18n="nav_features">Features</a>
+                <a href="#how" data-i18n="nav_how">How It Works</a>
+                <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+                <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+                <a href="#faq" data-i18n="nav_faq">FAQ</a>
+                <a href="#contact" data-i18n="nav_contact">Contact</a>
+            </div>
+            <div class="nav-cta">
+                <button class="btn-icon theme-toggle" data-i18n-aria="theme_toggle"><svg class="ic theme-icon" data-icon="moon"></svg></button>
+                <button class="lang-toggle" aria-label="Switch language">EN</button>
+                <a href="?page=account&amp;form=login" data-nav="account" data-form="login" class="btn btn-ghost btn-sm" data-i18n="login">Login</a>
+                <a href="?page=account&amp;form=signup" data-nav="account" data-form="signup" class="btn btn-primary btn-sm" data-i18n="signup">Sign Up</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" data-i18n-aria="toggle_menu"><svg class="ic" data-icon="menu"></svg></button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="lang-toggle theme-toggle mobile-theme-toggle" data-i18n-aria="theme_toggle"><svg class="ic theme-icon" data-icon="moon"></svg></button>
+            <button class="lang-toggle" aria-label="Switch language">EN</button>
+            <a href="#features" data-i18n="nav_features">Features</a>
+            <a href="#how" data-i18n="nav_how">How It Works</a>
+            <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+            <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+            <a href="#faq" data-i18n="nav_faq">FAQ</a>
+            <a href="#contact" data-i18n="nav_contact">Contact</a>
+            <a href="?page=account&amp;form=login" data-nav="account" data-form="login" data-i18n="login">Login</a>
+            <a href="?page=account&amp;form=signup" data-nav="account" data-form="signup" data-i18n="signup">Sign Up</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <span class="hero-badge"><svg class="ic" data-icon="car"></svg> <span data-i18n="hero_badge">Smart vehicle maintenance</span></span>
+            <h1 class="hero-title" data-i18n="hero_title">Keep Every Vehicle in Perfect Shape</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">Log services, get smart reminders, and understand your costs with beautiful analytics — all in one place.</p>
+            <div class="hero-buttons">
+                <a href="?page=account&amp;form=login" data-nav="account" data-form="login" class="btn btn-outline" data-i18n="login">Login</a>
+                <a href="?page=account&amp;form=signup" data-nav="account" data-form="signup" class="btn btn-primary" data-i18n="get_started_free">Get Started Free</a>
+            </div>
+            <span class="hero-badge hero-trust-badge"><svg class="ic" data-icon="shield"></svg> <span data-i18n="hero_trust">All your data is stored securely on our servers — protected against loss, so you can access your vehicle data anytime, anywhere.</span></span>
+        </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <span class="stat-emoji"><svg class="ic" data-icon="car"></svg></span>
+                    <h3 data-i18n="stat_multi_title">Multiple Vehicles</h3>
+                    <p data-i18n="stat_multi_desc">Track your whole fleet from one dashboard.</p>
+                </div>
+                <div class="stat-item reveal reveal-d1">
+                    <span class="stat-emoji"><svg class="ic" data-icon="clock"></svg></span>
+                    <h3 data-i18n="stat_alerts_title">Smart Alerts</h3>
+                    <p data-i18n="stat_alerts_desc">Never miss an oil change or brake check again.</p>
+                </div>
+                <div class="stat-item reveal reveal-d2">
+                    <span class="stat-emoji"><svg class="ic" data-icon="barChart"></svg></span>
+                    <h3 data-i18n="stat_cost_title">Cost Analytics</h3>
+                    <p data-i18n="stat_cost_desc">See monthly spend and cost by service type.</p>
+                </div>
+                <div class="stat-item reveal reveal-d3">
+                    <span class="stat-emoji"><svg class="ic" data-icon="file"></svg></span>
+                    <h3 data-i18n="stat_export_title">PDF &amp; CSV Export</h3>
+                    <p data-i18n="stat_export_desc">Export full history in one click.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n="features_title">Powerful Features</h2>
+            <div class="features-grid">
+                <div class="feature-card reveal reveal-d1">
+                    <div class="feature-icon"><svg class="ic" data-icon="car"></svg></div>
+                    <h3 data-i18n="feat_profiles_title">Vehicle Profiles</h3>
+                    <p data-i18n="feat_profiles_desc">Manage multiple vehicles with all essential details.</p>
+                </div>
+                <div class="feature-card reveal reveal-d2">
+                    <div class="feature-icon"><svg class="ic" data-icon="wrench"></svg></div>
+                    <h3 data-i18n="feat_tracking_title">Maintenance Tracking</h3>
+                    <p data-i18n="feat_tracking_desc">Log every service, filter by vehicle, and never miss a due date.</p>
+                </div>
+                <div class="feature-card reveal reveal-d3">
+                    <div class="feature-icon"><svg class="ic" data-icon="clock"></svg></div>
+                    <h3 data-i18n="feat_reminders_title">Smart Reminders</h3>
+                    <p data-i18n="feat_reminders_desc">Get notified when oil change, brake check or any service is due.</p>
+                </div>
+                <div class="feature-card reveal reveal-d4">
+                    <div class="feature-icon"><svg class="ic" data-icon="barChart"></svg></div>
+                    <h3 data-i18n="feat_analytics_title">Advanced Analytics</h3>
+                    <p data-i18n="feat_analytics_desc">Interactive charts and cost breakdowns.</p>
+                </div>
+                <div class="feature-card reveal reveal-d5">
+                    <div class="feature-icon"><svg class="ic" data-icon="scroll"></svg></div>
+                    <h3 data-i18n="feat_timeline_title">Service Timeline</h3>
+                    <p data-i18n="feat_timeline_desc">Visual history of all maintenance events.</p>
+                </div>
+                <div class="feature-card reveal reveal-d6">
+                    <div class="feature-icon"><svg class="ic" data-icon="file"></svg></div>
+                    <h3 data-i18n="feat_reports_title">PDF Reports</h3>
+                    <p data-i18n="feat_reports_desc">Export full maintenance history as a clean PDF or CSV.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n="how_title">How It Works</h2>
+            <div class="steps">
+                <div class="step reveal reveal-d1">
+                    <div class="step-number">1</div>
+                    <h3 data-i18n="step1_title">Create Account</h3>
+                    <p data-i18n="step1_desc">Sign up in seconds and add your vehicles.</p>
+                </div>
+                <div class="step reveal reveal-d2">
+                    <div class="step-number">2</div>
+                    <h3 data-i18n="step2_title">Log Services</h3>
+                    <p data-i18n="step2_desc">Enter maintenance records as you perform them.</p>
+                </div>
+                <div class="step reveal reveal-d3">
+                    <div class="step-number">3</div>
+                    <h3 data-i18n="step3_title">Get Reminders</h3>
+                    <p data-i18n="step3_desc">Receive alerts when service is near or overdue.</p>
+                </div>
+                <div class="step reveal reveal-d4">
+                    <div class="step-number">4</div>
+                    <h3 data-i18n="step4_title">Analyze &amp; Export</h3>
+                    <p data-i18n="step4_desc">View trends, costs, and export reports anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n="pricing_title">Simple, Transparent Pricing</h2>
+            <p class="section-sub reveal" data-i18n="pricing_sub">Start with a 30-day free trial, then choose the plan that fits you.</p>
+            <div id="landingPlans" class="reveal"></div>
+            <p class="pricing-note reveal"><svg class="ic" data-icon="gift"></svg> <span data-i18n="pricing_trial_note">30-day free trial</span></p>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n="reviews_title">What Our Users Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card reveal reveal-d1">
+                    <div class="review-stars"><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg></div>
+                    <p data-i18n="rev1_text">I manage three cars for my business and the reminders alone save me a fortune. The reports are a lifesaver.</p>
+                    <div class="review-author">
+                        <span class="avatar avatar-sm">A</span>
+                        <div><strong data-i18n="rev1_name">Ahmed S.</strong><br><span class="muted" data-i18n="rev1_role">Fleet owner</span></div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-d2">
+                    <div class="review-stars"><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg></div>
+                    <p data-i18n="rev2_text">Simple, fast and fully in Arabic. Our whole family now shares one subscription.</p>
+                    <div class="review-author">
+                        <span class="avatar avatar-sm">M</span>
+                        <div><strong data-i18n="rev2_name">Mona K.</strong><br><span class="muted" data-i18n="rev2_role">Family plan user</span></div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-d3">
+                    <div class="review-stars"><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg><svg class="ic" data-icon="star"></svg></div>
+                    <p data-i18n="rev3_text">The service timeline and Excel export are exactly what I needed.</p>
+                    <div class="review-author">
+                        <span class="avatar avatar-sm">O</span>
+                        <div><strong data-i18n="rev3_name">Omar T.</strong><br><span class="muted" data-i18n="rev3_role">Car enthusiast</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n="faq_title">Frequently Asked Questions</h2>
+            <p class="section-sub reveal" data-i18n="faq_sub">Quick answers to the most common questions.</p>
+            <div class="faq-list reveal" id="landingFaq">
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q1">What is Maintenance Logger?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a1">Maintenance Logger is a vehicle maintenance tracker that helps you log services, schedule reminders, track costs, and export reports for one or more vehicles.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q2">How does the 30-day free trial work?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a2">When you sign up, your subscription starts in a free trial state for 30 days. You can use all plan features during the trial at no cost.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q3">What happens after my free trial ends?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a3">After the trial ends, you will be asked to choose a plan and submit a payment request. Your access continues once the payment is approved by our team.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q4">Can I upgrade my subscription at any time?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a4">Yes. You can upgrade or change your plan anytime from the Subscription page, and the new plan applies immediately after approval.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q5">What payment methods are supported?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a5">We accept payment via InstaPay and mobile wallets. You send the amount and submit the transaction number with a screenshot for verification.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q6">How long does payment approval take?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a6">Payment requests are usually reviewed within a few hours. You can follow the status from the pending banner inside the app.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q7">Is my vehicle data secure?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a7">Yes. All your data is stored securely on our servers, with automatic backups to prevent any data loss. You can access your vehicle data from anywhere, on any device.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q8">Can I use my account on multiple devices?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a8">Yes. Log in from any device and your data is always with you, synced securely to our servers so you can manage your vehicles from anywhere.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q9">Can I manage multiple vehicles?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a9">Absolutely. Depending on your plan you can manage up to 10 vehicles, log services for each, and view reports for the whole fleet.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" type="button" aria-expanded="false">
+                        <span data-i18n="faq_q10">How can I contact customer support?</span>
+                        <svg class="ic faq-chevron" data-icon="chevronDown"></svg>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p data-i18n="faq_a10">You can reach us on WhatsApp or by phone at 01284844245, available daily from 9:00 to 21:00.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Support Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n="contact_title">Get in Touch</h2>
+            <p class="section-sub reveal" data-i18n="contact_sub">We are here to help you.</p>
+            <div class="contact-grid reveal">
+                <div class="contact-card">
+                    <div class="contact-icon"><svg class="ic" data-icon="phone"></svg></div>
+                    <h3 data-i18n="contact_support_label">Support (phone / WhatsApp)</h3>
+                    <a href="tel:+201284844245" dir="ltr">01284844245</a>
+                    <a href="https://wa.me/201284844245" target="_blank" rel="noopener" class="btn btn-sm btn-outline">WhatsApp</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><svg class="ic" data-icon="card"></svg></div>
+                    <h3 data-i18n="contact_payment_label">Payment (InstaPay / Mobile Wallet)</h3>
+                    <a href="tel:+201500345552" dir="ltr">01500345552</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><svg class="ic" data-icon="clock"></svg></div>
+                    <h3 data-i18n="support_title">Support</h3>
+                    <p class="muted"><svg class="ic" data-icon="clock"></svg> 9:00 - 21:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section class="privacy" id="privacy">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n="privacy_title">Privacy Policy</h2>
+            <div class="privacy-box reveal">
+                <p data-i18n="privacy_p1">All your data is stored securely on our servers with automatic backups, so your vehicle history is never lost and stays accessible from anywhere, on any device. We do not sell or share your personal data with third parties.</p>
+                <p data-i18n="privacy_p2">When you submit a payment request, the transaction number and screenshot are visible only to the admin for verification and are never shared publicly.</p>
+                <p data-i18n="privacy_p3">Contact us at 01284844245 for any privacy questions or to request deletion of your data.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container reveal">
+            <h2 data-i18n="cta_title">Ready to take control of your vehicle maintenance?</h2>
+            <a href="?page=account&amp;form=signup" data-nav="account" data-form="signup" class="btn btn-primary btn-large" data-i18n="get_started_now">Get Started Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img class="brand-logo" src="Data/IMG/favicon.png" alt="Maintenance Logger logo">
+                <span data-i18n="brand">Maintenance Logger</span>
+            </div>
+            <div class="footer-links">
+                <a href="#features" data-i18n="nav_features">Features</a>
+                <a href="#how" data-i18n="nav_how">How It Works</a>
+                <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+                <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+                <a href="#faq" data-i18n="nav_faq">FAQ</a>
+                <a href="#contact" data-i18n="nav_contact">Contact</a>
+                <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+                <a href="?page=account&amp;form=login" data-nav="account" data-form="login" data-i18n="login">Login</a>
+                <a href="?page=account&amp;form=signup" data-nav="account" data-form="signup" data-i18n="signup">Sign Up</a>
+            </div>
+            <p class="footer-copy">© <span id="year">2026</span> <span data-i18n="brand">Maintenance Logger</span>. <span data-i18n="footer_tagline">Keep your fleet rolling.</span></p>
+        </div>
+    </footer>
+
+    <!-- Payment Modal (pay before creating an account) -->
+    <div class="modal" id="payModal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closePayModal()" aria-label="Close">&times;</button>
+            <div id="payModalBody"></div>
+        </div>
+    </div>
+    </div>
+
+    <!-- ============ ACCOUNT PAGE ============ -->
+    <div id="page-account">
+    <div class="auth-container">
+        <div class="auth-card">
+            <button class="lang-toggle lang-toggle-card" aria-label="Switch language">EN</button>
+            <div class="auth-brand">
+                <img src="Data/IMG/favicon.png" alt="Maintenance Logger logo">
+            </div>
+            <h2 class="auth-title" data-i18n="welcome">Welcome</h2>
+
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form">
+                <h3 data-i18n="login">Login</h3>
+                <div class="form-group">
+                    <label for="login-email" data-i18n="email_or_phone">Email or Phone</label>
+                    <input type="text" id="login-email" autocomplete="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password" data-i18n="password">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="login-password" required>
+                        <button type="button" class="toggle-password" data-target="login-password" data-i18n-aria="show_password"><svg class="ic" data-icon="eye"></svg></button>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="login">Login</button>
+                <p class="form-switch auth-form-link"><a href="#" id="show-forgot" data-i18n="forgot_password">Forgot password?</a></p>
+                <p class="form-switch"><span data-i18n="no_account">Don't have an account?</span> <a href="#" id="show-signup" data-i18n="signup">Sign Up</a></p>
+                <div id="login-error" class="error-message"></div>
+            </form>
+
+            <!-- Forgot Password Form (initially hidden) -->
+            <form id="forgot-form" class="auth-form hidden">
+                <h3 data-i18n="forgot_password">Forgot Password</h3>
+                <p class="muted" data-i18n="forgot_sub">Enter your phone number or email linked to your account.</p>
+                <div class="form-group">
+                    <label for="forgot-ident" data-i18n="email_or_phone">Phone or Email</label>
+                    <input type="text" id="forgot-ident" autocomplete="username" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="send_reset_link">Send Reset Link</button>
+                <p class="form-switch"><a href="#" id="show-login-from-forgot" data-i18n="login">Login</a></p>
+                <div id="forgot-error" class="error-message"></div>
+                <div id="forgot-ok" class="success-message"></div>
+            </form>
+
+            <!-- Sign Up Form (initially hidden) -->
+            <form id="signup-form" class="auth-form hidden">
+                <h3 data-i18n="signup">Sign Up</h3>
+                <div class="form-group">
+                    <label for="signup-name" data-i18n="full_name">Full Name</label>
+                    <input type="text" id="signup-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-phone" data-i18n="phone_number">Phone Number</label>
+                    <input type="tel" id="signup-phone" autocomplete="tel" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email" data-i18n="email_optional">Email (optional)</label>
+                    <input type="email" id="signup-email" autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="signup-password" data-i18n="password">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="signup-password" required>
+                        <button type="button" class="toggle-password" data-target="signup-password" data-i18n-aria="show_password"><svg class="ic" data-icon="eye"></svg></button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="signup-confirm" data-i18n="confirm_password">Confirm Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="signup-confirm" required>
+                        <button type="button" class="toggle-password" data-target="signup-confirm" data-i18n-aria="show_password"><svg class="ic" data-icon="eye"></svg></button>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="signup">Sign Up</button>
+                <p class="form-switch"><span data-i18n="have_account">Already have an account?</span> <a href="#" id="show-login" data-i18n="login">Login</a></p>
+                <div id="signup-error" class="error-message"></div>
+            </form>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- ============ APP PAGE ============ -->
+    <div id="page-app">
+    <!-- Sidebar (desktop) -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2><img class="sidebar-logo" src="Data/IMG/favicon.png" alt="Maintenance Logger logo"> <span data-i18n="brand">Maintenance Logger</span></h2>
+            <button class="close-sidebar" id="closeSidebar" data-i18n-aria="close_sidebar">
+                <img src="Data/IMG/close.png" alt="Close sidebar">
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-view="dashboard"><svg class="ic" data-icon="barChart"></svg> <span data-i18n="app_dashboard">Dashboard</span></a>
+            <a href="#" class="nav-item" data-view="vehicles"><svg class="ic" data-icon="car"></svg> <span data-i18n="app_vehicles">Vehicles</span></a>
+            <a href="#" class="nav-item" data-view="maintenance"><svg class="ic" data-icon="wrench"></svg> <span data-i18n="app_maintenance">Maintenance</span></a>
+            <a href="#" class="nav-item" data-view="reports"><svg class="ic" data-icon="file"></svg> <span data-i18n="app_reports">Reports</span></a>
+            <a href="#" class="nav-item" data-view="timeline"><svg class="ic" data-icon="calendar"></svg> <span data-i18n="app_timeline">Timeline</span></a>
+            <div class="nav-divider"></div>
+            <a href="#" class="nav-item" data-view="subscription"><svg class="ic" data-icon="card"></svg> <span data-i18n="menu_subscription">Subscription</span></a>
+            <a href="#" class="nav-item hidden" data-view="family" data-family-nav id="familyNav"><svg class="ic" data-icon="users"></svg> <span data-i18n="menu_family">Family</span></a>
+            <a href="#" class="nav-item admin-nav hidden" data-view="admin" id="adminNav"><svg class="ic" data-icon="gear"></svg> <span data-i18n="admin_title">Admin</span></a>
+            <div class="nav-divider"></div>
+            <a href="../Dashboard/index.html" class="nav-item admin-nav hidden"><svg class="ic" data-icon="shield"></svg> <span data-i18n="admin_standalone">Full Admin Panel</span></a>
+            <a href="#" class="nav-item" data-view="settings"><svg class="ic" data-icon="gear"></svg> <span data-i18n="app_settings">Settings</span></a>
+            <a href="#" class="nav-item" data-view="security"><svg class="ic" data-icon="lock"></svg> <span data-i18n="app_security">Security</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <button class="btn-icon theme-toggle" data-i18n-aria="theme_toggle"><svg class="ic theme-icon" data-icon="moon"></svg></button>
+            <button class="lang-toggle btn-icon">EN</button>
+            <button id="logoutBtn" class="btn-icon"><svg class="ic" data-icon="logout"></svg></button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Top bar with menu toggle -->
+        <header class="top-bar">
+            <button class="menu-toggle" id="menuToggle" data-i18n-aria="toggle_menu"><svg class="ic" data-icon="menu"></svg></button>
+            <h1 id="pageTitle">Dashboard</h1>
+            <div class="top-bar-actions">
+                <!-- Profile menu -->
+                <div class="profile-menu" id="profileMenu">
+                    <button class="profile-trigger" id="profileTrigger" data-i18n-aria="open_profile_menu">
+                        <span class="avatar" id="headerAvatar"></span>
+                        <span class="profile-name" id="headerUserName">Profile</span>
+                        <span class="caret"><svg class="ic" data-icon="chevronDown"></svg></span>
+                    </button>
+                    <div class="profile-dropdown" id="profileDropdown">
+                        <div class="profile-dropdown-head">
+                            <span class="avatar avatar-lg" id="dropdownAvatar"></span>
+                            <div>
+                                <strong id="dropdownUserName">User</strong>
+                                <span class="muted" id="dropdownUserEmail"></span>
+                            </div>
+                        </div>
+                        <a href="#" class="profile-menu-item" data-action="subscription"><svg class="ic" data-icon="card"></svg> <span data-i18n="menu_subscription">Subscription</span></a>
+                        <a href="#" class="profile-menu-item" data-action="settings"><svg class="ic" data-icon="gear"></svg> <span data-i18n="menu_settings">Settings</span></a>
+                        <a href="#" class="profile-menu-item" data-action="security"><svg class="ic" data-icon="lock"></svg> <span data-i18n="menu_security">Security</span></a>
+                        <div class="profile-dropdown-foot">
+                            <button class="btn btn-danger btn-sm btn-block" id="logoutBtnMobile" data-i18n="logout">Logout</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic content views will be injected here -->
+        <div id="viewContainer"></div>
+
+        <!-- Floating Action Button -->
+        <button class="fab" id="fab">+</button>
+
+        <!-- Bottom Navigation (mobile) -->
+        <nav class="bottom-nav" id="bottomNav">
+            <a href="#" class="nav-item active" data-view="dashboard"><svg class="ic" data-icon="barChart"></svg></a>
+            <a href="#" class="nav-item" data-view="vehicles"><svg class="ic" data-icon="car"></svg></a>
+            <a href="#" class="nav-item" data-view="maintenance"><svg class="ic" data-icon="wrench"></svg></a>
+            <a href="#" class="nav-item" data-view="reports"><svg class="ic" data-icon="file"></svg></a>
+            <a href="#" class="nav-item" data-view="timeline"><svg class="ic" data-icon="calendar"></svg></a>
+            <a href="#" class="nav-item" data-view="subscription"><svg class="ic" data-icon="card"></svg></a>
+            <a href="#" class="nav-item hidden" data-view="family" data-family-nav><svg class="ic" data-icon="users"></svg></a>
+            <a href="../Dashboard/index.html" class="nav-item admin-nav hidden"><svg class="ic" data-icon="shield"></svg></a>
+        </nav>
+    </main>
+
+    <!-- Modals (hidden by default) -->
+    <div id="vehicleModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="vehicleModalTitle">Add Vehicle</h2>
+            <form id="vehicleForm">
+                <input type="hidden" id="vehicleId">
+                <div class="form-group">
+                    <label data-i18n="vehicle_name">Vehicle Name</label>
+                    <input type="text" id="vehicleName" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="vehicle_brand">Brand</label>
+                    <div class="brand-row">
+                        <div class="brand-picker">
+                            <input type="text" id="vehicleBrand" required autocomplete="off">
+                            <ul class="brand-dropdown" id="brandDropdown" hidden></ul>
+                        </div>
+                        <div class="brand-preview" id="brandPreview">
+                            <img id="brandPreviewLogo" alt="Brand logo" onerror="this.hidden = true">
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="model">Model</label>
+                    <input type="text" id="vehicleModel" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="year">Year</label>
+                    <input type="number" id="vehicleYear" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="current_mileage_km">Current Mileage (km)</label>
+                    <input type="number" id="vehicleMileage" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="license_plate">License Plate</label>
+                    <input type="text" id="vehiclePlate" required>
+                </div>
+                <button type="submit" class="btn btn-primary" data-i18n="save">Save</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="maintenanceModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="maintenanceModalTitle">Add Maintenance</h2>
+            <form id="maintenanceForm">
+                <input type="hidden" id="maintenanceId">
+                <div class="form-group">
+                    <label data-i18n="vehicle">Vehicle</label>
+                    <select id="maintenanceVehicle" required></select>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="maintenance_type">Maintenance Type</label>
+                    <select id="maintenanceType" required onchange="onMaintenanceTypeChange()">
+                        <option value="Engine Oil" data-i18n="type_engine_oil">Engine Oil</option>
+                        <option value="Air Filter" data-i18n="type_air_filter">Air Filter</option>
+                        <option value="Fuel Filter" data-i18n="type_fuel_filter">Fuel Filter</option>
+                        <option value="Brake Pads" data-i18n="type_brake_pads">Brake Pads</option>
+                        <option value="Timing Belt" data-i18n="type_timing_belt">Timing Belt</option>
+                        <option value="Other" data-i18n="type_other">Other</option>
+                        <option value="__add__" data-i18n="add_new_type">+ Add New Maintenance Type</option>
+                    </select>
+                    <div class="type-add-group" id="customTypeGroup" hidden>
+                        <input type="text" id="customTypeName" data-i18n-placeholder="custom_type_ph">
+                        <button type="button" class="btn btn-primary btn-sm" onclick="addMaintenanceType()" data-i18n="add">Add</button>
+                        <button type="button" class="btn btn-ghost btn-sm" onclick="cancelAddMaintenanceType()" data-i18n="cancel">Cancel</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label><span data-i18n="date">Date</span> <span class="field-hint" data-i18n="date_auto_hint">Enter the maintenance date.</span></label>
+                    <input type="date" id="maintenanceDate" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="service_interval_km">Service Interval (km)</label>
+                    <input type="number" id="maintenanceInterval" placeholder="e.g. 5000" min="0" step="1" required data-i18n-placeholder="interval_placeholder">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="change_after_km">Change After (km)</label>
+                    <input type="text" id="maintenanceChangeAfter" placeholder="Auto-calculated" disabled data-i18n-placeholder="change_after_placeholder">
+                    <p class="field-hint" data-i18n="change_after_hint">Calculated from the selected vehicle's current mileage + service interval.</p>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="cost_egp">Cost (EGP)</label>
+                    <input type="number" step="0.01" id="maintenanceCost" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="notes">Notes</label>
+                    <textarea id="maintenanceNotes"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" data-i18n="save">Save</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Complete Service Modal -->
+    <div id="completeServiceModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 data-i18n="complete_service_title">Complete Maintenance Service</h2>
+            <form id="completeServiceForm">
+                <input type="hidden" id="completeVehicleId">
+                <input type="hidden" id="completeServiceType">
+                <div class="form-group">
+                    <label data-i18n="complete_vehicle">Vehicle</label>
+                    <p class="modal-readonly" id="completeVehicleName"></p>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="complete_current_mileage">Current Mileage</label>
+                    <p class="modal-readonly" id="completeCurrentMileage"></p>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="complete_service_interval">Service Interval</label>
+                    <p class="modal-readonly" id="completeServiceInterval"></p>
+                </div>
+                <p class="field-hint" data-i18n="complete_service_hint">Completing this service archives the current record and automatically schedules the next maintenance from your current mileage.</p>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-ghost" onclick="closeCompleteServiceModal()" data-i18n="cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="complete_service">Complete Service</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Update Mileage Modal -->
+    <div id="mileageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 data-i18n="update_mileage_title">Update Vehicle Mileage</h2>
+            <form id="mileageForm">
+                <input type="hidden" id="mileageVehicleId">
+                <div class="form-group">
+                    <label data-i18n="complete_vehicle">Vehicle</label>
+                    <p class="modal-readonly" id="mileageVehicleName"></p>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="current_mileage_label">Current Mileage</label>
+                    <p class="modal-readonly" id="mileageCurrentValue"></p>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="new_mileage">New Mileage</label>
+                    <input type="number" id="mileageNewValue" min="0" step="1" required data-i18n-placeholder="new_mileage">
+                </div>
+                <p class="field-hint" data-i18n="update_mileage_hint">Enter the current odometer reading. It cannot be lower than the current mileage.</p>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-ghost" onclick="closeMileageModal()" data-i18n="cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="update_mileage">Update Mileage</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Crop Profile Photo Modal -->
+    <div id="cropModal" class="modal">
+        <div class="modal-content crop-modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 data-i18n="crop_title">Crop Profile Photo</h2>
+            <div class="crop-stage" id="cropStage">
+                <img class="crop-image" id="cropImage" alt="">
+            </div>
+            <div class="crop-controls">
+                <button type="button" class="crop-control-btn" id="cropZoomOut" data-i18n-aria="zoom_out" aria-label="Zoom out"><svg class="ic" data-icon="minus"></svg></button>
+                <input type="range" class="crop-zoom-range" id="cropZoom" min="1" max="3" step="0.01" value="1" aria-label="Zoom">
+                <button type="button" class="crop-control-btn" id="cropZoomIn" data-i18n-aria="zoom_in" aria-label="Zoom in">+</button>
+                <button type="button" class="crop-control-btn" id="cropRotate" data-i18n-aria="rotate" aria-label="Rotate"><svg class="ic" data-icon="rotate"></svg></button>
+            </div>
+            <div class="crop-actions">
+                <button type="button" class="btn btn-ghost" id="cropCancel" data-i18n="cancel">Cancel</button>
+                <button type="button" class="btn btn-primary" id="cropSave" data-i18n="crop_save">Crop &amp; Save</button>
+            </div>
+            <div class="crop-optimizing" id="cropOptimizing" hidden>
+                <div class="crop-optimizing-spinner"></div>
+                <span data-i18n="photo_optimizing">Optimizing your profile photo...</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <script src="Data/JS/Master.js"></script>
+</body>
+</html>

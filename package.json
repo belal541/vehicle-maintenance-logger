@@ -1,0 +1,9 @@
+{
+  "name": "vehicle-maintenance-logger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vehicle maintenance tracker with maintenance logger, reminders and admin dashboard",
+  "scripts": {
+    "test": "node tests/runtime-test.js"
+  }
+}

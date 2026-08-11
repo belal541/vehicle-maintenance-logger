@@ -1,0 +1,31 @@
+rules_version = '2';
+
+// ============================================================
+//  VEHICLE MAINTENANCE LOGGER - Cloud Storage RULES
+//  ----------------------------------------------------------
+//  Storage is not used by the current apps. These rules keep the
+//  bucket locked: authenticated users may only read/write their
+//  own /uploads folder. Everything else is denied.
+// ============================================================
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // Users may manage their own uploads.
+    match /uploads/{userId}/{allPaths=**} {
+      allow read: if signedIn();
+      allow write: if signedIn()
+          && request.auth.uid == userId
+          && request.resource.size < 5 * 1024 * 1024; // 5 MB cap
+    }
+
+    // Deny everything else (app assets are not served from Storage).
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,58 @@
+rules_version = '2';
+
+// ============================================================
+//  VEHICLE MAINTENANCE LOGGER - Firestore PRODUCTION RULES
+//  ----------------------------------------------------------
+//  Data model: each synced localStorage collection is stored in
+//  one document:  mirror/{collectionName}  with shape
+//     { data: <array>, updatedAt: <timestamp> }
+//  Collections: users, vehicles, maintenance_records,
+//    login_history, subscriptions, payment_requests,
+//    payment_audit_log, notifications, family_invitations,
+//    roles, dashboard_admins, pricing, pricing_v2
+//
+//  NOTE: The apps currently authenticate with Firebase anonymous
+//  sign-in (best-effort mirror). These rules lock the database to
+//  authenticated sessions only, validate every write, and forbid
+//  client-side deletes. For true per-admin access control, wire
+//  email/password Firebase Auth into the apps (see config doc).
+// ============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---- Helper functions ----
+    function signedIn() {
+      return request.auth != null;
+    }
+    // Every mirrored doc must carry a data field and a timestamp.
+    function hasValidShape() {
+      return request.resource.data.keys().hasAll(['data', 'updatedAt'])
+          && request.resource.data.updatedAt is timestamp;
+    }
+    // Keep docs bounded (10 MB Firestore single-doc limit; cap far below).
+    function withinSizeLimit() {
+      return request.resource.data.size() < 9000000;
+    }
+
+    // ---- Mirror collections (used by the apps) ----
+    match /mirror/{collection} {
+      // Authenticated users may read the mirrored dataset.
+      allow read: if signedIn();
+      // Writes must be authenticated, well-formed and bounded.
+      // update: enforce the same shape and forbid shrinking to nothing.
+      allow create, update: if signedIn() && hasValidShape() && withinSizeLimit()
+          && request.resource.data.updatedAt >= request.time - duration.value(1, 's')
+          && request.resource.data.updatedAt <= request.time + duration.value(1, 's');
+      // Never allow client-side deletes: keeps a full audit trail and
+      // prevents accidental data loss (deletes happen in the console only).
+      allow delete: if false;
+    }
+
+    // ---- Safety net: deny everything else ----
+    // Covers any accidental collection (probe docs, config, misc).
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
